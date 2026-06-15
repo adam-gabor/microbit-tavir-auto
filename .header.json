@@ -1,0 +1,16 @@
+{
+    "name": "tavir_auto_01",
+    "meta": {},
+    "editor": "pyprj",
+    "pubId": "",
+    "pubCurrent": false,
+    "target": "microbit",
+    "targetVersion": "6.0.19",
+    "id": "2b335c5c-d324-4cf9-7669-38105770a043",
+    "recentUse": 1729464210,
+    "modificationTime": 1729464210,
+    "path": "tavir-auto",
+    "cloudCurrent": false,
+    "saveId": null,
+    "githubCurrent": false
+}
